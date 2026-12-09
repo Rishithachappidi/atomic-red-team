@@ -2,7 +2,9 @@
 
 # Atomic Red Team
 
-![GitHub Action Status](https://github.com/redcanaryco/atomic-red-team/actions/workflows/validate-atomics.yml/badge.svg?branch=master) ![Atomics](https://img.shields.io/badge/Atomics-1950-flat.svg) ![GitHub Action Status](https://github.com/redcanaryco/atomic-red-team/actions/workflows/generate-docs.yml/badge.svg?branch=master)
+[![Validate atomics workflow status](https://github.com/redcanaryco/atomic-red-team/actions/workflows/validate-atomics.yml/badge.svg?branch=master)](https://github.com/redcanaryco/atomic-red-team/actions/workflows/validate-atomics.yml)
+![Atomics](https://img.shields.io/badge/Atomics-1950-flat.svg)
+[![Generate docs workflow status](https://github.com/redcanaryco/atomic-red-team/actions/workflows/generate-docs.yml/badge.svg?branch=master)](https://github.com/redcanaryco/atomic-red-team/actions/workflows/generate-docs.yml)
 
 
 Atomic Red Team™ is a library of tests mapped to the
