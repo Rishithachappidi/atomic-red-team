@@ -43,3 +43,18 @@ becoming a contributor, check out these resources:
 - Contribute to linux atomics quickly from GitHub Codespaces. For more details, click [here](https://github.com/redcanaryco/atomic-red-team/wiki/Github-Codespaces)
 
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/redcanaryco/atomic-red-team)
+
+### Run the Python checks locally
+
+For changes to the Python tools in `atomic_red_team/`, use Poetry and the
+Python version specified in the [Python test workflow](.github/workflows/run-python-tests.yml)
+(currently 3.12.4). From the repository root, run:
+
+```text
+poetry env use 3.12
+poetry install --no-interaction
+poetry run pytest atomic_red_team/tests
+```
+
+These tests check the Python models and YAML validator. They do not execute
+atomic tests.
